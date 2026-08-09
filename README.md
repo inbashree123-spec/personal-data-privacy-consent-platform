@@ -16,15 +16,11 @@ This project also includes a linked royal shopping website called `SHOPEASE`.
 - Hourly threshold alerts for SHOPEASE admin retrieval actions
 - MongoDB backend
 - Gmail SMTP email support
+### Demo Access
 
-## Demo Credentials
-
-- User:
-  - Email: `inbashree123@gmail.com`
-  - Password: `user123`
-- Admin:
-  - Email: `admin@privacyguard.com`
-  - Password: `admin123`
+The application includes separate user and administrator roles for demonstration purposes.
+Demo credentials are intentionally not published in this repository.`
+    `
 
 ## Local Run
 
